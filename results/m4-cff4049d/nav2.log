@@ -1,0 +1,2194 @@
+[WARN] [1798041435.029539878] [rmw_cyclonedds_cpp]: system rmem_max (212992) is lower than the recommended minimum of 8388608. Increase it: sudo sysctl -w net.core.rmem_max=8388608
+[INFO] [1798041435.038392920] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.038983628] [costmap]: Creating Costmap
+[INFO] [1798041435.039016503] [costmap]: Configuring
+[INFO] [1798041435.041809170] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041435.042094337] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041435.053255462] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.053311462] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.053322920] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.055749753] [costmap]: Shutting down
+[INFO] [1798041435.055760378] [benchmark]: Destroying
+[INFO] [1798041435.080797378] [costmap]: Destroying
+[INFO] [1798041435.106091378] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.106250087] [costmap]: Creating Costmap
+[INFO] [1798041435.106262128] [costmap]: Configuring
+[INFO] [1798041435.107951503] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041435.108020420] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041435.115813462] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.115859712] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.115870503] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.119141837] [costmap]: Shutting down
+[INFO] [1798041435.119155212] [benchmark]: Destroying
+[INFO] [1798041435.159104170] [costmap]: Destroying
+[INFO] [1798041435.183016420] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.183247670] [costmap]: Creating Costmap
+[INFO] [1798041435.183263670] [costmap]: Configuring
+[INFO] [1798041435.185273128] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041435.185358628] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041435.193884837] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.193920378] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.193931753] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.197482878] [costmap]: Shutting down
+[INFO] [1798041435.197492587] [benchmark]: Destroying
+[INFO] [1798041435.219006212] [costmap]: Destroying
+[INFO] [1798041435.246609545] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.246834587] [costmap]: Creating Costmap
+[INFO] [1798041435.246849795] [costmap]: Configuring
+[INFO] [1798041435.248716128] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041435.248800295] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041435.256847545] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.256884545] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.256895795] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.259566420] [costmap]: Shutting down
+[INFO] [1798041435.259574503] [benchmark]: Destroying
+[INFO] [1798041435.280915087] [costmap]: Destroying
+[INFO] [1798041435.310787420] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.311010878] [costmap]: Creating Costmap
+[INFO] [1798041435.311029337] [costmap]: Configuring
+[INFO] [1798041435.312818462] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041435.312906337] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041435.321172628] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.321220295] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.321232420] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.323839628] [costmap]: Shutting down
+[INFO] [1798041435.323848753] [benchmark]: Destroying
+[INFO] [1798041435.346586295] [costmap]: Destroying
+[INFO] [1798041435.368186712] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.368399378] [costmap]: Creating Costmap
+[INFO] [1798041435.368413212] [costmap]: Configuring
+[INFO] [1798041435.370179628] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041435.370263712] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041435.378247045] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.378284920] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.378296795] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.384480545] [costmap]: Shutting down
+[INFO] [1798041435.384504212] [benchmark]: Destroying
+[INFO] [1798041435.411496712] [costmap]: Destroying
+[INFO] [1798041435.444028128] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.444262670] [costmap]: Creating Costmap
+[INFO] [1798041435.444277212] [costmap]: Configuring
+[INFO] [1798041435.446054212] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041435.446137253] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041435.456523253] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.456587920] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.456610253] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.499189587] [costmap]: Shutting down
+[INFO] [1798041435.499238504] [benchmark]: Destroying
+[INFO] [1798041435.533026879] [costmap]: Destroying
+[INFO] [1798041435.558365670] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.558598045] [costmap]: Creating Costmap
+[INFO] [1798041435.558613962] [costmap]: Configuring
+[INFO] [1798041435.560366254] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041435.560455045] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041435.568509504] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.568579254] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.568591962] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.614390879] [costmap]: Shutting down
+[INFO] [1798041435.614432754] [benchmark]: Destroying
+[INFO] [1798041435.646886920] [costmap]: Destroying
+[INFO] [1798041435.672469545] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.672680754] [costmap]: Creating Costmap
+[INFO] [1798041435.672695504] [costmap]: Configuring
+[INFO] [1798041435.674450504] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041435.674541962] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041435.682324212] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.682357462] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.682367462] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.695387212] [costmap]: Shutting down
+[INFO] [1798041435.695397587] [benchmark]: Destroying
+[INFO] [1798041435.728351045] [costmap]: Destroying
+[INFO] [1798041435.754420170] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.754628129] [costmap]: Creating Costmap
+[INFO] [1798041435.754642837] [costmap]: Configuring
+[INFO] [1798041435.756420504] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041435.756496087] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041435.764412379] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.764444420] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.764454670] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.769831545] [costmap]: Shutting down
+[INFO] [1798041435.769838754] [benchmark]: Destroying
+[INFO] [1798041435.808051004] [costmap]: Destroying
+[INFO] [1798041435.836002670] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.836185754] [costmap]: Creating Costmap
+[INFO] [1798041435.836201629] [costmap]: Configuring
+[INFO] [1798041435.838177379] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041435.838252837] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041435.847286379] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.847322462] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.847333420] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.853477004] [costmap]: Shutting down
+[INFO] [1798041435.853484712] [benchmark]: Destroying
+[INFO] [1798041435.878084170] [costmap]: Destroying
+[INFO] [1798041435.906301420] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.906451920] [costmap]: Creating Costmap
+[INFO] [1798041435.906466337] [costmap]: Configuring
+[INFO] [1798041435.908566170] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041435.908643504] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041435.918007337] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.918044295] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.918055962] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041435.931544670] [costmap]: Shutting down
+[INFO] [1798041435.931552504] [benchmark]: Destroying
+[INFO] [1798041435.976107254] [costmap]: Destroying
+[INFO] [1798041435.998876837] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041435.999090629] [costmap]: Creating Costmap
+[INFO] [1798041435.999105420] [costmap]: Configuring
+[INFO] [1798041436.001250712] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.001350004] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.010566295] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.010601920] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.010613087] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.031060545] [costmap]: Shutting down
+[INFO] [1798041436.031067920] [benchmark]: Destroying
+[INFO] [1798041436.063183962] [costmap]: Destroying
+[INFO] [1798041436.081694670] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.081842087] [costmap]: Creating Costmap
+[INFO] [1798041436.081855337] [costmap]: Configuring
+[INFO] [1798041436.083776420] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.083847254] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.092375712] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.092410170] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.092419379] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.094253795] [costmap]: Shutting down
+[INFO] [1798041436.094260504] [benchmark]: Destroying
+[INFO] [1798041436.126015712] [costmap]: Destroying
+[INFO] [1798041436.151361212] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.151512462] [costmap]: Creating Costmap
+[INFO] [1798041436.151537545] [costmap]: Configuring
+[INFO] [1798041436.153641295] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.153718337] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.162899712] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.162931337] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.162940879] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.165411754] [costmap]: Shutting down
+[INFO] [1798041436.165418629] [benchmark]: Destroying
+[INFO] [1798041436.192104004] [costmap]: Destroying
+[INFO] [1798041436.216977337] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.217130754] [costmap]: Creating Costmap
+[INFO] [1798041436.217144421] [costmap]: Configuring
+[INFO] [1798041436.219236337] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.219322212] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.228623337] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.228653712] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.228663004] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.230112796] [costmap]: Shutting down
+[INFO] [1798041436.230119421] [benchmark]: Destroying
+[INFO] [1798041436.266082337] [costmap]: Destroying
+[INFO] [1798041436.288628546] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.288792004] [costmap]: Creating Costmap
+[INFO] [1798041436.288807296] [costmap]: Configuring
+[INFO] [1798041436.291071754] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.291165337] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.300725754] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.300756921] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.300766712] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.303235712] [costmap]: Shutting down
+[INFO] [1798041436.303242046] [benchmark]: Destroying
+[INFO] [1798041436.341198046] [costmap]: Destroying
+[INFO] [1798041436.366995962] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.367157546] [costmap]: Creating Costmap
+[INFO] [1798041436.367173254] [costmap]: Configuring
+[INFO] [1798041436.369433587] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.369533046] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.379457046] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.379489462] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.379500087] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.383789629] [costmap]: Shutting down
+[INFO] [1798041436.383796796] [benchmark]: Destroying
+[INFO] [1798041436.414115129] [costmap]: Destroying
+[INFO] [1798041436.438724462] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.438884421] [costmap]: Creating Costmap
+[INFO] [1798041436.438899712] [costmap]: Configuring
+[INFO] [1798041436.441187046] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.441271587] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.450797212] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.450827254] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.450836921] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.452554796] [costmap]: Shutting down
+[INFO] [1798041436.452561671] [benchmark]: Destroying
+[INFO] [1798041436.485134462] [costmap]: Destroying
+[INFO] [1798041436.514510296] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.514812046] [costmap]: Creating Costmap
+[INFO] [1798041436.514833046] [costmap]: Configuring
+[INFO] [1798041436.517376629] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.517493671] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.527644671] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.527696254] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.527711212] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.529427546] [costmap]: Shutting down
+[INFO] [1798041436.529441421] [benchmark]: Destroying
+[INFO] [1798041436.557670129] [costmap]: Destroying
+[INFO] [1798041436.580164546] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.580368421] [costmap]: Creating Costmap
+[INFO] [1798041436.580382712] [costmap]: Configuring
+[INFO] [1798041436.582136921] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.582216087] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.590081379] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.590114254] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.590124796] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.593419379] [costmap]: Shutting down
+[INFO] [1798041436.593428296] [benchmark]: Destroying
+[INFO] [1798041436.626045421] [costmap]: Destroying
+[INFO] [1798041436.650977629] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.651114254] [costmap]: Creating Costmap
+[INFO] [1798041436.651126796] [costmap]: Configuring
+[INFO] [1798041436.652865087] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.652932796] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.660861921] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.660889421] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.660898129] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.675072004] [costmap]: Shutting down
+[INFO] [1798041436.675078462] [benchmark]: Destroying
+[INFO] [1798041436.715038462] [costmap]: Destroying
+[INFO] [1798041436.731262004] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.731402587] [costmap]: Creating Costmap
+[INFO] [1798041436.731416421] [costmap]: Configuring
+[INFO] [1798041436.733319129] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.733392754] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.741683087] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.741711796] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.741721462] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.758115962] [costmap]: Shutting down
+[INFO] [1798041436.758124421] [benchmark]: Destroying
+[INFO] [1798041436.792192421] [costmap]: Destroying
+[INFO] [1798041436.813395254] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.813540587] [costmap]: Creating Costmap
+[INFO] [1798041436.813554921] [costmap]: Configuring
+[INFO] [1798041436.815423296] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.815493421] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.823908629] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.823937546] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.823950629] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.830893004] [costmap]: Shutting down
+[INFO] [1798041436.830899462] [benchmark]: Destroying
+[INFO] [1798041436.863076296] [costmap]: Destroying
+[INFO] [1798041436.878674629] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.878840254] [costmap]: Creating Costmap
+[INFO] [1798041436.878854629] [costmap]: Configuring
+[INFO] [1798041436.880789379] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.880861046] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.889404504] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.889434838] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.889443838] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.891575963] [costmap]: Shutting down
+[INFO] [1798041436.891582546] [benchmark]: Destroying
+[INFO] [1798041436.926057046] [costmap]: Destroying
+[INFO] [1798041436.948680171] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.948929421] [costmap]: Creating Costmap
+[INFO] [1798041436.948946629] [costmap]: Configuring
+[INFO] [1798041436.951132254] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041436.951233379] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041436.960567921] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041436.960605588] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.960617463] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041436.965080713] [costmap]: Shutting down
+[INFO] [1798041436.965088963] [benchmark]: Destroying
+[INFO] [1798041437.001063338] [costmap]: Destroying
+[INFO] [1798041437.027769754] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.027952296] [costmap]: Creating Costmap
+[INFO] [1798041437.027968254] [costmap]: Configuring
+[INFO] [1798041437.030277629] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041437.030369129] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041437.040040796] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.040076296] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.040086588] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.056238129] [costmap]: Shutting down
+[INFO] [1798041437.056245254] [benchmark]: Destroying
+[INFO] [1798041437.090044254] [costmap]: Destroying
+[INFO] [1798041437.122733213] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.122955213] [costmap]: Creating Costmap
+[INFO] [1798041437.122975171] [costmap]: Configuring
+[INFO] [1798041437.125317629] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041437.125423129] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041437.134967296] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.135010379] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.135021796] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.153768546] [costmap]: Shutting down
+[INFO] [1798041437.153776838] [benchmark]: Destroying
+[INFO] [1798041437.190090921] [costmap]: Destroying
+[INFO] [1798041437.217200463] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.217413796] [costmap]: Creating Costmap
+[INFO] [1798041437.217429588] [costmap]: Configuring
+[INFO] [1798041437.219566171] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041437.219650171] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041437.228672588] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.228704629] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.228714838] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.234737338] [costmap]: Shutting down
+[INFO] [1798041437.234744629] [benchmark]: Destroying
+[INFO] [1798041437.265055879] [costmap]: Destroying
+[INFO] [1798041437.292034588] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.292193004] [costmap]: Creating Costmap
+[INFO] [1798041437.292208213] [costmap]: Configuring
+[INFO] [1798041437.294320796] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041437.294398838] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041437.303740796] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.303771463] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.303780963] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.305939963] [costmap]: Shutting down
+[INFO] [1798041437.305946671] [benchmark]: Destroying
+[INFO] [1798041437.342065046] [costmap]: Destroying
+[INFO] [1798041437.367539004] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.367724338] [costmap]: Creating Costmap
+[INFO] [1798041437.367741796] [costmap]: Configuring
+[INFO] [1798041437.370071754] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041437.370165796] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041437.379812379] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.379861254] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.379875463] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.383093296] [costmap]: Shutting down
+[INFO] [1798041437.383101754] [benchmark]: Destroying
+[INFO] [1798041437.421071504] [costmap]: Destroying
+[INFO] [1798041437.444986713] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.445173504] [costmap]: Creating Costmap
+[INFO] [1798041437.445191171] [costmap]: Configuring
+[INFO] [1798041437.447485379] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041437.447587421] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041437.457279838] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.457313879] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.457323796] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.463666629] [costmap]: Shutting down
+[INFO] [1798041437.463676421] [benchmark]: Destroying
+[INFO] [1798041437.509898754] [costmap]: Destroying
+[INFO] [1798041437.542780379] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.543077546] [costmap]: Creating Costmap
+[INFO] [1798041437.543096504] [costmap]: Configuring
+[INFO] [1798041437.545926421] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041437.546150629] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041437.561019088] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.561088046] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.561101379] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.567910838] [costmap]: Shutting down
+[INFO] [1798041437.567931171] [benchmark]: Destroying
+[INFO] [1798041437.606075463] [costmap]: Destroying
+[INFO] [1798041437.636282671] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.636567296] [costmap]: Creating Costmap
+[INFO] [1798041437.636585880] [costmap]: Configuring
+[INFO] [1798041437.638928421] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041437.639026338] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041437.648949671] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.648989046] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.649001546] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.652510255] [costmap]: Shutting down
+[INFO] [1798041437.652518588] [benchmark]: Destroying
+[INFO] [1798041437.677030921] [costmap]: Destroying
+[INFO] [1798041437.700233796] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.700409338] [costmap]: Creating Costmap
+[INFO] [1798041437.700424546] [costmap]: Configuring
+[INFO] [1798041437.702565963] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041437.702651255] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041437.711970921] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.712006671] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.712018255] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.715229796] [costmap]: Shutting down
+[INFO] [1798041437.715237213] [benchmark]: Destroying
+[INFO] [1798041437.747070171] [costmap]: Destroying
+[INFO] [1798041437.778216005] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.778385088] [costmap]: Creating Costmap
+[INFO] [1798041437.778400588] [costmap]: Configuring
+[INFO] [1798041437.780677380] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041437.780764421] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041437.790440880] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.790472546] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.790482755] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.799977963] [costmap]: Shutting down
+[INFO] [1798041437.799985338] [benchmark]: Destroying
+[INFO] [1798041437.842091213] [costmap]: Destroying
+[INFO] [1798041437.863805546] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.864051671] [costmap]: Creating Costmap
+[INFO] [1798041437.864068505] [costmap]: Configuring
+[INFO] [1798041437.866324005] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041437.866405588] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041437.875977630] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.876012213] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.876023005] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.883946880] [costmap]: Shutting down
+[INFO] [1798041437.883953963] [benchmark]: Destroying
+[INFO] [1798041437.922085338] [costmap]: Destroying
+[INFO] [1798041437.951571463] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.951738546] [costmap]: Creating Costmap
+[INFO] [1798041437.951753713] [costmap]: Configuring
+[INFO] [1798041437.954037796] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041437.954122005] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041437.964082046] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041437.964113880] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.964124088] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041437.974687505] [costmap]: Shutting down
+[INFO] [1798041437.974695130] [benchmark]: Destroying
+[INFO] [1798041438.008055713] [costmap]: Destroying
+[INFO] [1798041438.041622921] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041438.041959213] [costmap]: Creating Costmap
+[INFO] [1798041438.041983380] [costmap]: Configuring
+[INFO] [1798041438.044387171] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041438.044500421] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041438.054841296] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041438.054912005] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041438.054924796] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041438.056569296] [costmap]: Shutting down
+[INFO] [1798041438.056579380] [benchmark]: Destroying
+[INFO] [1798041438.097300463] [costmap]: Destroying
+[INFO] [1798041438.128251796] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041438.128570421] [costmap]: Creating Costmap
+[INFO] [1798041438.128592338] [costmap]: Configuring
+[INFO] [1798041438.131063046] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041438.131171921] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041438.142449421] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041438.142501755] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041438.142516671] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041438.144798421] [costmap]: Shutting down
+[INFO] [1798041438.144812338] [benchmark]: Destroying
+[INFO] [1798041438.181000713] [costmap]: Destroying
+[INFO] [1798041438.206946713] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041438.207248713] [costmap]: Creating Costmap
+[INFO] [1798041438.207268213] [costmap]: Configuring
+[INFO] [1798041438.209672171] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041438.209784838] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041438.220246755] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041438.220299630] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041438.220323421] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041438.246876838] [costmap]: Shutting down
+[INFO] [1798041438.246894171] [benchmark]: Destroying
+[INFO] [1798041438.275264297] [costmap]: Destroying
+[INFO] [1798041438.302608713] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041438.302900505] [costmap]: Creating Costmap
+[INFO] [1798041438.302918172] [costmap]: Configuring
+[INFO] [1798041438.305026755] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041438.305117505] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041438.313963005] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041438.314013297] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041438.314027130] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041438.317392380] [costmap]: Shutting down
+[INFO] [1798041438.317407047] [benchmark]: Destroying
+[INFO] [1798041438.354106213] [costmap]: Destroying
+[INFO] [1798041438.381014505] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041438.381299755] [costmap]: Creating Costmap
+[INFO] [1798041438.381317213] [costmap]: Configuring
+[INFO] [1798041438.383568588] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041438.383669797] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041438.393335922] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041438.393385297] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041438.393398505] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041438.456282130] [costmap]: Shutting down
+[INFO] [1798041438.456311880] [benchmark]: Destroying
+[INFO] [1798041438.497403963] [costmap]: Destroying
+[INFO] [1798041440.531113714] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041440.531384631] [costmap]: Creating Costmap
+[INFO] [1798041440.531401881] [costmap]: Configuring
+[INFO] [1798041440.533276589] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041440.533387714] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041440.541299923] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041440.541332881] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041440.541343548] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041440.543778964] [costmap]: Shutting down
+[INFO] [1798041440.543786173] [benchmark]: Destroying
+[INFO] [1798041440.590376548] [costmap]: Destroying
+[INFO] [1798041440.616804923] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041440.616974589] [costmap]: Creating Costmap
+[INFO] [1798041440.616989631] [costmap]: Configuring
+[INFO] [1798041440.618889256] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041440.618962714] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041440.627225298] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041440.627256798] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041440.627266423] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041440.630696423] [costmap]: Shutting down
+[INFO] [1798041440.630703756] [benchmark]: Destroying
+[INFO] [1798041440.669211131] [costmap]: Destroying
+[INFO] [1798041440.699639673] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041440.699811089] [costmap]: Creating Costmap
+[INFO] [1798041440.699827339] [costmap]: Configuring
+[INFO] [1798041440.701971506] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041440.702065381] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041440.711175006] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041440.711208048] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041440.711218881] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041440.715035048] [costmap]: Shutting down
+[INFO] [1798041440.715042589] [benchmark]: Destroying
+[INFO] [1798041440.757089964] [costmap]: Destroying
+[INFO] [1798041440.794313881] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041440.794538464] [costmap]: Creating Costmap
+[INFO] [1798041440.794558673] [costmap]: Configuring
+[INFO] [1798041440.796869756] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041440.796967214] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041440.809097923] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041440.809147423] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041440.809159964] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041440.812767423] [costmap]: Shutting down
+[INFO] [1798041440.812779256] [benchmark]: Destroying
+[INFO] [1798041440.849409381] [costmap]: Destroying
+[INFO] [1798041440.877235298] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041440.877571464] [costmap]: Creating Costmap
+[INFO] [1798041440.877594631] [costmap]: Configuring
+[INFO] [1798041440.879956048] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041440.880064089] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041440.890198673] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041440.890261839] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041440.890274548] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041440.893383881] [costmap]: Shutting down
+[INFO] [1798041440.893401798] [benchmark]: Destroying
+[INFO] [1798041440.926469298] [costmap]: Destroying
+[INFO] [1798041440.958139589] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041440.958425881] [costmap]: Creating Costmap
+[INFO] [1798041440.958460839] [costmap]: Configuring
+[INFO] [1798041440.961128381] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041440.961246298] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041440.971588881] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041440.971629673] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041440.971641923] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041440.979547548] [costmap]: Shutting down
+[INFO] [1798041440.979559214] [benchmark]: Destroying
+[INFO] [1798041441.018046964] [costmap]: Destroying
+[INFO] [1798041441.046121839] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.046365256] [costmap]: Creating Costmap
+[INFO] [1798041441.046382798] [costmap]: Configuring
+[INFO] [1798041441.048718589] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041441.048813714] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041441.058663423] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.058703048] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.058715131] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.096670798] [costmap]: Shutting down
+[INFO] [1798041441.096685756] [benchmark]: Destroying
+[INFO] [1798041441.137140548] [costmap]: Destroying
+[INFO] [1798041441.164946048] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.165174090] [costmap]: Creating Costmap
+[INFO] [1798041441.165191548] [costmap]: Configuring
+[INFO] [1798041441.167216631] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041441.167298006] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041441.175996298] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.176032006] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.176042965] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.215234756] [costmap]: Shutting down
+[INFO] [1798041441.215249840] [benchmark]: Destroying
+[INFO] [1798041441.253897048] [costmap]: Destroying
+[INFO] [1798041441.274300756] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.274547381] [costmap]: Creating Costmap
+[INFO] [1798041441.274567256] [costmap]: Configuring
+[INFO] [1798041441.276450715] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041441.276556840] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041441.284999631] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.285044298] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.285064465] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.298141548] [costmap]: Shutting down
+[INFO] [1798041441.298164173] [benchmark]: Destroying
+[INFO] [1798041441.330677048] [costmap]: Destroying
+[INFO] [1798041441.359038506] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.359278548] [costmap]: Creating Costmap
+[INFO] [1798041441.359295048] [costmap]: Configuring
+[INFO] [1798041441.361269006] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041441.361364340] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041441.370255715] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.370307631] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.370319340] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.375400256] [costmap]: Shutting down
+[INFO] [1798041441.375409131] [benchmark]: Destroying
+[INFO] [1798041441.400141256] [costmap]: Destroying
+[INFO] [1798041441.426203590] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.426439131] [costmap]: Creating Costmap
+[INFO] [1798041441.426458631] [costmap]: Configuring
+[INFO] [1798041441.428519340] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041441.428626881] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041441.437313131] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.437350881] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.437362715] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.444059131] [costmap]: Shutting down
+[INFO] [1798041441.444067131] [benchmark]: Destroying
+[INFO] [1798041441.488076840] [costmap]: Destroying
+[INFO] [1798041441.507132631] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.507353965] [costmap]: Creating Costmap
+[INFO] [1798041441.507370173] [costmap]: Configuring
+[INFO] [1798041441.509509423] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041441.509598006] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041441.518713340] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.518747756] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.518758631] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.532159340] [costmap]: Shutting down
+[INFO] [1798041441.532166715] [benchmark]: Destroying
+[INFO] [1798041441.566092506] [costmap]: Destroying
+[INFO] [1798041441.589518131] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.589703131] [costmap]: Creating Costmap
+[INFO] [1798041441.589719340] [costmap]: Configuring
+[INFO] [1798041441.591876381] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041441.591960881] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041441.601124465] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.601156881] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.601167631] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.621075881] [costmap]: Shutting down
+[INFO] [1798041441.621084506] [benchmark]: Destroying
+[INFO] [1798041441.653051465] [costmap]: Destroying
+[INFO] [1798041441.681172590] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.681324256] [costmap]: Creating Costmap
+[INFO] [1798041441.681338673] [costmap]: Configuring
+[INFO] [1798041441.683316756] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041441.683392381] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041441.692101881] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.692132715] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.692142506] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.693956090] [costmap]: Shutting down
+[INFO] [1798041441.693963256] [benchmark]: Destroying
+[INFO] [1798041441.734082131] [costmap]: Destroying
+[INFO] [1798041441.761244757] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.761424882] [costmap]: Creating Costmap
+[INFO] [1798041441.761441548] [costmap]: Configuring
+[INFO] [1798041441.763787090] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041441.763870507] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041441.773485548] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.773517215] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.773539173] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.776071340] [costmap]: Shutting down
+[INFO] [1798041441.776078465] [benchmark]: Destroying
+[INFO] [1798041441.818080715] [costmap]: Destroying
+[INFO] [1798041441.845475173] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.845680048] [costmap]: Creating Costmap
+[INFO] [1798041441.845699423] [costmap]: Configuring
+[INFO] [1798041441.848034965] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041441.848123465] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041441.858293923] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.858340173] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.858353132] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.859925715] [costmap]: Shutting down
+[INFO] [1798041441.859937882] [benchmark]: Destroying
+[INFO] [1798041441.894487798] [costmap]: Destroying
+[INFO] [1798041441.916751548] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.917136007] [costmap]: Creating Costmap
+[INFO] [1798041441.917164798] [costmap]: Configuring
+[INFO] [1798041441.919731965] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041441.919854840] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041441.929900007] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.929945090] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.929958590] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041441.932466257] [costmap]: Shutting down
+[INFO] [1798041441.932476923] [benchmark]: Destroying
+[INFO] [1798041441.967101423] [costmap]: Destroying
+[INFO] [1798041441.998848715] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041441.999076048] [costmap]: Creating Costmap
+[INFO] [1798041441.999094382] [costmap]: Configuring
+[INFO] [1798041442.001567923] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041442.001662882] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041442.012014840] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.012054298] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.012066132] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.016343965] [costmap]: Shutting down
+[INFO] [1798041442.016352007] [benchmark]: Destroying
+[INFO] [1798041442.048028507] [costmap]: Destroying
+[INFO] [1798041442.075214548] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.075401007] [costmap]: Creating Costmap
+[INFO] [1798041442.075417173] [costmap]: Configuring
+[INFO] [1798041442.077737882] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041442.077834757] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041442.087900298] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.087933382] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.087944340] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.089694007] [costmap]: Shutting down
+[INFO] [1798041442.089701923] [benchmark]: Destroying
+[INFO] [1798041442.122217548] [costmap]: Destroying
+[INFO] [1798041442.147904548] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.148075423] [costmap]: Creating Costmap
+[INFO] [1798041442.148092173] [costmap]: Configuring
+[INFO] [1798041442.150401590] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041442.150490132] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041442.160588340] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.160621090] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.160631673] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.162239965] [costmap]: Shutting down
+[INFO] [1798041442.162247882] [benchmark]: Destroying
+[INFO] [1798041442.196319965] [costmap]: Destroying
+[INFO] [1798041442.222260590] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.222425798] [costmap]: Creating Costmap
+[INFO] [1798041442.222441382] [costmap]: Configuring
+[INFO] [1798041442.224719340] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041442.224804423] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041442.234867632] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.234901382] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.234912215] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.239680507] [costmap]: Shutting down
+[INFO] [1798041442.239687673] [benchmark]: Destroying
+[INFO] [1798041442.270048340] [costmap]: Destroying
+[INFO] [1798041442.294091132] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.294252590] [costmap]: Creating Costmap
+[INFO] [1798041442.294268007] [costmap]: Configuring
+[INFO] [1798041442.296560757] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041442.296645173] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041442.306402632] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.306436590] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.306446090] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.324082423] [costmap]: Shutting down
+[INFO] [1798041442.324088882] [benchmark]: Destroying
+[INFO] [1798041442.356191757] [costmap]: Destroying
+[INFO] [1798041442.376685298] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.376841882] [costmap]: Creating Costmap
+[INFO] [1798041442.376861632] [costmap]: Configuring
+[INFO] [1798041442.378916048] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041442.378991715] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041442.388037673] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.388078632] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.388091590] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.406781923] [costmap]: Shutting down
+[INFO] [1798041442.406788923] [benchmark]: Destroying
+[INFO] [1798041442.451085298] [costmap]: Destroying
+[INFO] [1798041442.475249840] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.475415799] [costmap]: Creating Costmap
+[INFO] [1798041442.475430674] [costmap]: Configuring
+[INFO] [1798041442.477472507] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041442.477554632] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041442.486554674] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.486584840] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.486594757] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.493128840] [costmap]: Shutting down
+[INFO] [1798041442.493135715] [benchmark]: Destroying
+[INFO] [1798041442.530110257] [costmap]: Destroying
+[INFO] [1798041442.558284090] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.558459340] [costmap]: Creating Costmap
+[INFO] [1798041442.558476090] [costmap]: Configuring
+[INFO] [1798041442.560747840] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041442.560840215] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041442.570465382] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.570499007] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.570509549] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.573175465] [costmap]: Shutting down
+[INFO] [1798041442.573182674] [benchmark]: Destroying
+[INFO] [1798041442.617115799] [costmap]: Destroying
+[INFO] [1798041442.654862382] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.655042715] [costmap]: Creating Costmap
+[INFO] [1798041442.655059840] [costmap]: Configuring
+[INFO] [1798041442.657585049] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041442.657682549] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041442.668389965] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.668425007] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.668440632] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.674153590] [costmap]: Shutting down
+[INFO] [1798041442.674160882] [benchmark]: Destroying
+[INFO] [1798041442.710060215] [costmap]: Destroying
+[INFO] [1798041442.739277007] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.739469590] [costmap]: Creating Costmap
+[INFO] [1798041442.739485882] [costmap]: Configuring
+[INFO] [1798041442.741974924] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041442.742063549] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041442.752334924] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.752370174] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.752381090] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.770243507] [costmap]: Shutting down
+[INFO] [1798041442.770250674] [benchmark]: Destroying
+[INFO] [1798041442.804250090] [costmap]: Destroying
+[INFO] [1798041442.831149049] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.831310465] [costmap]: Creating Costmap
+[INFO] [1798041442.831325465] [costmap]: Configuring
+[INFO] [1798041442.833440257] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041442.833531257] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041442.843034174] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.843064840] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.843074715] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.862265590] [costmap]: Shutting down
+[INFO] [1798041442.862274674] [benchmark]: Destroying
+[INFO] [1798041442.896098590] [costmap]: Destroying
+[INFO] [1798041442.920624465] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.920783590] [costmap]: Creating Costmap
+[INFO] [1798041442.920797965] [costmap]: Configuring
+[INFO] [1798041442.922844590] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041442.922930965] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041442.932029215] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041442.932059632] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.932069382] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041442.937708715] [costmap]: Shutting down
+[INFO] [1798041442.937715965] [benchmark]: Destroying
+[INFO] [1798041442.976080549] [costmap]: Destroying
+[INFO] [1798041442.999886090] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.000045549] [costmap]: Creating Costmap
+[INFO] [1798041443.000060424] [costmap]: Configuring
+[INFO] [1798041443.002190924] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.002273590] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.011696215] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.011728174] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.011737840] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.014115799] [costmap]: Shutting down
+[INFO] [1798041443.014122965] [benchmark]: Destroying
+[INFO] [1798041443.038155965] [costmap]: Destroying
+[INFO] [1798041443.058947465] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.059104840] [costmap]: Creating Costmap
+[INFO] [1798041443.059119965] [costmap]: Configuring
+[INFO] [1798041443.061245757] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.061336340] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.070754924] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.070785882] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.070795632] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.073889215] [costmap]: Shutting down
+[INFO] [1798041443.073896424] [benchmark]: Destroying
+[INFO] [1798041443.110041882] [costmap]: Destroying
+[INFO] [1798041443.138992757] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.139161799] [costmap]: Creating Costmap
+[INFO] [1798041443.139178007] [costmap]: Configuring
+[INFO] [1798041443.141454424] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.141557590] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.151280340] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.151311757] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.151325299] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.157650799] [costmap]: Shutting down
+[INFO] [1798041443.157658091] [benchmark]: Destroying
+[INFO] [1798041443.185262674] [costmap]: Destroying
+[INFO] [1798041443.213921466] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.214124591] [costmap]: Creating Costmap
+[INFO] [1798041443.214140341] [costmap]: Configuring
+[INFO] [1798041443.216339174] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.216421382] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.225993507] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.226041716] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.226054257] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.232647091] [costmap]: Shutting down
+[INFO] [1798041443.232673299] [benchmark]: Destroying
+[INFO] [1798041443.267354257] [costmap]: Destroying
+[INFO] [1798041443.294988924] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.295238091] [costmap]: Creating Costmap
+[INFO] [1798041443.295253924] [costmap]: Configuring
+[INFO] [1798041443.297584882] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.297684799] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.307407132] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.307445299] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.307455674] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.310935966] [costmap]: Shutting down
+[INFO] [1798041443.310943257] [benchmark]: Destroying
+[INFO] [1798041443.351278424] [costmap]: Destroying
+[INFO] [1798041443.378955924] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.379138757] [costmap]: Creating Costmap
+[INFO] [1798041443.379155257] [costmap]: Configuring
+[INFO] [1798041443.381449632] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.381547966] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.391792007] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.391828049] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.391838966] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.395180007] [costmap]: Shutting down
+[INFO] [1798041443.395187549] [benchmark]: Destroying
+[INFO] [1798041443.428920841] [costmap]: Destroying
+[INFO] [1798041443.454843507] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.455016507] [costmap]: Creating Costmap
+[INFO] [1798041443.455031632] [costmap]: Configuring
+[INFO] [1798041443.457296257] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.457379882] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.467550382] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.467582757] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.467593049] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.477037382] [costmap]: Shutting down
+[INFO] [1798041443.477044216] [benchmark]: Destroying
+[INFO] [1798041443.505081674] [costmap]: Destroying
+[INFO] [1798041443.531890549] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.532059174] [costmap]: Creating Costmap
+[INFO] [1798041443.532074882] [costmap]: Configuring
+[INFO] [1798041443.534213549] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.534293799] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.543991132] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.544022882] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.544032716] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.552090299] [costmap]: Shutting down
+[INFO] [1798041443.552097674] [benchmark]: Destroying
+[INFO] [1798041443.586067632] [costmap]: Destroying
+[INFO] [1798041443.607933507] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.608089007] [costmap]: Creating Costmap
+[INFO] [1798041443.608103716] [costmap]: Configuring
+[INFO] [1798041443.610240632] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.610320549] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.619659591] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.619689799] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.619699174] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.629720882] [costmap]: Shutting down
+[INFO] [1798041443.629727674] [benchmark]: Destroying
+[INFO] [1798041443.662093632] [costmap]: Destroying
+[INFO] [1798041443.687662257] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.687814841] [costmap]: Creating Costmap
+[INFO] [1798041443.687829132] [costmap]: Configuring
+[INFO] [1798041443.689925132] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.690002132] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.699158299] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.699189716] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.699199132] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.700821674] [costmap]: Shutting down
+[INFO] [1798041443.700828382] [benchmark]: Destroying
+[INFO] [1798041443.739054882] [costmap]: Destroying
+[INFO] [1798041443.759719132] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.759903799] [costmap]: Creating Costmap
+[INFO] [1798041443.759923174] [costmap]: Configuring
+[INFO] [1798041443.762069216] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.762149341] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.771751299] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.771783299] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.771793591] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.773548674] [costmap]: Shutting down
+[INFO] [1798041443.773556049] [benchmark]: Destroying
+[INFO] [1798041443.806033132] [costmap]: Destroying
+[INFO] [1798041443.823556049] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.823722799] [costmap]: Creating Costmap
+[INFO] [1798041443.823738549] [costmap]: Configuring
+[INFO] [1798041443.825836007] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.825918257] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.835750466] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.835780091] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.835789299] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.863085049] [costmap]: Shutting down
+[INFO] [1798041443.863091674] [benchmark]: Destroying
+[INFO] [1798041443.889149424] [costmap]: Destroying
+[INFO] [1798041443.911097591] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.911231591] [costmap]: Creating Costmap
+[INFO] [1798041443.911244383] [costmap]: Configuring
+[INFO] [1798041443.913131174] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.913205341] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.921540841] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.921568216] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.921576716] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.925015841] [costmap]: Shutting down
+[INFO] [1798041443.925021924] [benchmark]: Destroying
+[INFO] [1798041443.957279591] [costmap]: Destroying
+[INFO] [1798041443.983226216] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.983447216] [costmap]: Creating Costmap
+[INFO] [1798041443.983461091] [costmap]: Configuring
+[INFO] [1798041443.985457841] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041443.985543341] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041443.994499799] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041443.994538716] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041443.994549633] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041444.061044633] [costmap]: Shutting down
+[INFO] [1798041444.061053758] [benchmark]: Destroying
+[INFO] [1798041444.095035716] [costmap]: Destroying
+[INFO] [1798041446.134783759] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.135010884] [costmap]: Creating Costmap
+[INFO] [1798041446.135027384] [costmap]: Configuring
+[INFO] [1798041446.136766759] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041446.136846259] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041446.144684467] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.144727634] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.144741967] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.147171217] [costmap]: Shutting down
+[INFO] [1798041446.147178634] [benchmark]: Destroying
+[INFO] [1798041446.187052592] [costmap]: Destroying
+[INFO] [1798041446.211170050] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.211336092] [costmap]: Creating Costmap
+[INFO] [1798041446.211351259] [costmap]: Configuring
+[INFO] [1798041446.213180134] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041446.213256592] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041446.221295134] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.221327050] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.221337634] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.224658384] [costmap]: Shutting down
+[INFO] [1798041446.224668009] [benchmark]: Destroying
+[INFO] [1798041446.269051342] [costmap]: Destroying
+[INFO] [1798041446.292379134] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.292570092] [costmap]: Creating Costmap
+[INFO] [1798041446.292588050] [costmap]: Configuring
+[INFO] [1798041446.294629634] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041446.294715217] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041446.303830634] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.303866967] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.303877592] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.307521092] [costmap]: Shutting down
+[INFO] [1798041446.307539759] [benchmark]: Destroying
+[INFO] [1798041446.350077967] [costmap]: Destroying
+[INFO] [1798041446.382296967] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.382474592] [costmap]: Creating Costmap
+[INFO] [1798041446.382492259] [costmap]: Configuring
+[INFO] [1798041446.384798467] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041446.384887842] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041446.394455634] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.394491634] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.394503884] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.397691175] [costmap]: Shutting down
+[INFO] [1798041446.397699300] [benchmark]: Destroying
+[INFO] [1798041446.448039092] [costmap]: Destroying
+[INFO] [1798041446.470195050] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.470406675] [costmap]: Creating Costmap
+[INFO] [1798041446.470426384] [costmap]: Configuring
+[INFO] [1798041446.472818592] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041446.472915675] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041446.483107550] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.483144925] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.483157342] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.486210717] [costmap]: Shutting down
+[INFO] [1798041446.486218842] [benchmark]: Destroying
+[INFO] [1798041446.523975050] [costmap]: Destroying
+[INFO] [1798041446.552113259] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.552305717] [costmap]: Creating Costmap
+[INFO] [1798041446.552322967] [costmap]: Configuring
+[INFO] [1798041446.554613842] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041446.554706759] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041446.564753717] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.564787884] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.564801300] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.572170217] [costmap]: Shutting down
+[INFO] [1798041446.572182259] [benchmark]: Destroying
+[INFO] [1798041446.614242967] [costmap]: Destroying
+[INFO] [1798041446.648127550] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.648316300] [costmap]: Creating Costmap
+[INFO] [1798041446.648334425] [costmap]: Configuring
+[INFO] [1798041446.650648425] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041446.650738300] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041446.660733051] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.660768801] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.660780259] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.699902801] [costmap]: Shutting down
+[INFO] [1798041446.699911967] [benchmark]: Destroying
+[INFO] [1798041446.740032634] [costmap]: Destroying
+[INFO] [1798041446.765864051] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.766064551] [costmap]: Creating Costmap
+[INFO] [1798041446.766080551] [costmap]: Configuring
+[INFO] [1798041446.767991467] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041446.768079842] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041446.776610884] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.776644926] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.776654884] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.815648967] [costmap]: Shutting down
+[INFO] [1798041446.815655676] [benchmark]: Destroying
+[INFO] [1798041446.848071259] [costmap]: Destroying
+[INFO] [1798041446.877936717] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.878091301] [costmap]: Creating Costmap
+[INFO] [1798041446.878106134] [costmap]: Configuring
+[INFO] [1798041446.879903384] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041446.879971676] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041446.888035592] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.888062009] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.888070426] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.900587967] [costmap]: Shutting down
+[INFO] [1798041446.900594509] [benchmark]: Destroying
+[INFO] [1798041446.937065342] [costmap]: Destroying
+[INFO] [1798041446.960272926] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.960426467] [costmap]: Creating Costmap
+[INFO] [1798041446.960441301] [costmap]: Configuring
+[INFO] [1798041446.962369717] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041446.962444551] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041446.971077426] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041446.971122051] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.971132342] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041446.976832176] [costmap]: Shutting down
+[INFO] [1798041446.976838926] [benchmark]: Destroying
+[INFO] [1798041447.021030509] [costmap]: Destroying
+[INFO] [1798041447.048194842] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.048378092] [costmap]: Creating Costmap
+[INFO] [1798041447.048397134] [costmap]: Configuring
+[INFO] [1798041447.050517134] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041447.050609967] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041447.059975301] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.060009217] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.060020051] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.066040134] [costmap]: Shutting down
+[INFO] [1798041447.066047384] [benchmark]: Destroying
+[INFO] [1798041447.114237009] [costmap]: Destroying
+[INFO] [1798041447.136654926] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.136835551] [costmap]: Creating Costmap
+[INFO] [1798041447.136851967] [costmap]: Configuring
+[INFO] [1798041447.139188592] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041447.139275884] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041447.149038676] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.149075301] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.149085634] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.161485301] [costmap]: Shutting down
+[INFO] [1798041447.161495426] [benchmark]: Destroying
+[INFO] [1798041447.197785759] [costmap]: Destroying
+[INFO] [1798041447.226699134] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.226876342] [costmap]: Creating Costmap
+[INFO] [1798041447.226892884] [costmap]: Configuring
+[INFO] [1798041447.229030926] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041447.229117259] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041447.238804301] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.238862759] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.238876676] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.259805592] [costmap]: Shutting down
+[INFO] [1798041447.259821634] [benchmark]: Destroying
+[INFO] [1798041447.301920801] [costmap]: Destroying
+[INFO] [1798041447.320662009] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.320846009] [costmap]: Creating Costmap
+[INFO] [1798041447.320863884] [costmap]: Configuring
+[INFO] [1798041447.322832592] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041447.322909676] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041447.331586301] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.331618259] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.331628134] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.333417384] [costmap]: Shutting down
+[INFO] [1798041447.333424342] [benchmark]: Destroying
+[INFO] [1798041447.359396759] [costmap]: Destroying
+[INFO] [1798041447.384679551] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.384866843] [costmap]: Creating Costmap
+[INFO] [1798041447.384879426] [costmap]: Configuring
+[INFO] [1798041447.386592551] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041447.386666009] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041447.394484593] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.394515593] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.394529968] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.396623468] [costmap]: Shutting down
+[INFO] [1798041447.396630468] [benchmark]: Destroying
+[INFO] [1798041447.427080843] [costmap]: Destroying
+[INFO] [1798041447.444816593] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.444958384] [costmap]: Creating Costmap
+[INFO] [1798041447.444971384] [costmap]: Configuring
+[INFO] [1798041447.446737884] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041447.446809051] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041447.454648259] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.454677759] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.454686801] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.455951676] [costmap]: Shutting down
+[INFO] [1798041447.455958218] [benchmark]: Destroying
+[INFO] [1798041447.498087593] [costmap]: Destroying
+[INFO] [1798041447.522309509] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.522473218] [costmap]: Creating Costmap
+[INFO] [1798041447.522488343] [costmap]: Configuring
+[INFO] [1798041447.524515676] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041447.524600426] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041447.533615343] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.533646718] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.533657134] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.535965718] [costmap]: Shutting down
+[INFO] [1798041447.535972051] [benchmark]: Destroying
+[INFO] [1798041447.586091551] [costmap]: Destroying
+[INFO] [1798041447.612241759] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.612461634] [costmap]: Creating Costmap
+[INFO] [1798041447.612479676] [costmap]: Configuring
+[INFO] [1798041447.614722343] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041447.614809926] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041447.624334093] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.624375551] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.624387218] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.628520176] [costmap]: Shutting down
+[INFO] [1798041447.628539051] [benchmark]: Destroying
+[INFO] [1798041447.670968676] [costmap]: Destroying
+[INFO] [1798041447.692686926] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.692880718] [costmap]: Creating Costmap
+[INFO] [1798041447.692897843] [costmap]: Configuring
+[INFO] [1798041447.695101968] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041447.695188259] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041447.704844468] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.704881218] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.704892634] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.706637301] [costmap]: Shutting down
+[INFO] [1798041447.706645218] [benchmark]: Destroying
+[INFO] [1798041447.753095968] [costmap]: Destroying
+[INFO] [1798041447.783664926] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.783843301] [costmap]: Creating Costmap
+[INFO] [1798041447.783859509] [costmap]: Configuring
+[INFO] [1798041447.786124093] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041447.786221509] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041447.796367718] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.796403426] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.796413593] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.798051051] [costmap]: Shutting down
+[INFO] [1798041447.798058968] [benchmark]: Destroying
+[INFO] [1798041447.832113926] [costmap]: Destroying
+[INFO] [1798041447.859406093] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.859643051] [costmap]: Creating Costmap
+[INFO] [1798041447.859661301] [costmap]: Configuring
+[INFO] [1798041447.861981968] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041447.862077051] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041447.872207926] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.872248343] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.872264218] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.876273884] [costmap]: Shutting down
+[INFO] [1798041447.876282009] [benchmark]: Destroying
+[INFO] [1798041447.917140634] [costmap]: Destroying
+[INFO] [1798041447.944498051] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.944728218] [costmap]: Creating Costmap
+[INFO] [1798041447.944750384] [costmap]: Configuring
+[INFO] [1798041447.947187384] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041447.947285176] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041447.957641218] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041447.957679968] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.957692051] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041447.972470718] [costmap]: Shutting down
+[INFO] [1798041447.972489176] [benchmark]: Destroying
+[INFO] [1798041448.009154301] [costmap]: Destroying
+[INFO] [1798041448.031631843] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.031931176] [costmap]: Creating Costmap
+[INFO] [1798041448.031952301] [costmap]: Configuring
+[INFO] [1798041448.034126676] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041448.034246134] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041448.043233509] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.043282093] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.043301343] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.059338218] [costmap]: Shutting down
+[INFO] [1798041448.059384176] [benchmark]: Destroying
+[INFO] [1798041448.095990343] [costmap]: Destroying
+[INFO] [1798041448.123611718] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.123875093] [costmap]: Creating Costmap
+[INFO] [1798041448.123894051] [costmap]: Configuring
+[INFO] [1798041448.125904135] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041448.125997801] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041448.135042135] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.135083343] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.135096176] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.141277676] [costmap]: Shutting down
+[INFO] [1798041448.141286426] [benchmark]: Destroying
+[INFO] [1798041448.186106635] [costmap]: Destroying
+[INFO] [1798041448.211727176] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.211932301] [costmap]: Creating Costmap
+[INFO] [1798041448.211948760] [costmap]: Configuring
+[INFO] [1798041448.214108968] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041448.214195885] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041448.223890343] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.223933135] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.223945801] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.226124051] [costmap]: Shutting down
+[INFO] [1798041448.226132385] [benchmark]: Destroying
+[INFO] [1798041448.268160801] [costmap]: Destroying
+[INFO] [1798041448.297584760] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.297813135] [costmap]: Creating Costmap
+[INFO] [1798041448.297831885] [costmap]: Configuring
+[INFO] [1798041448.300232468] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041448.300347760] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041448.310337135] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.310377010] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.310389218] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.314834468] [costmap]: Shutting down
+[INFO] [1798041448.314842135] [benchmark]: Destroying
+[INFO] [1798041448.357052843] [costmap]: Destroying
+[INFO] [1798041448.385298510] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.385520135] [costmap]: Creating Costmap
+[INFO] [1798041448.385547593] [costmap]: Configuring
+[INFO] [1798041448.387957051] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041448.388056301] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041448.398275385] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.398310426] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.398321301] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.413014635] [costmap]: Shutting down
+[INFO] [1798041448.413023426] [benchmark]: Destroying
+[INFO] [1798041448.457234885] [costmap]: Destroying
+[INFO] [1798041448.489088676] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.489294093] [costmap]: Creating Costmap
+[INFO] [1798041448.489312135] [costmap]: Configuring
+[INFO] [1798041448.491656176] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041448.491751343] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041448.501837926] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.501877010] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.501889218] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.518522760] [costmap]: Shutting down
+[INFO] [1798041448.518536260] [benchmark]: Destroying
+[INFO] [1798041448.564116260] [costmap]: Destroying
+[INFO] [1798041448.592893051] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.593076968] [costmap]: Creating Costmap
+[INFO] [1798041448.593094010] [costmap]: Configuring
+[INFO] [1798041448.595247385] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041448.595330051] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041448.605074051] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.605112426] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.605124801] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.611184093] [costmap]: Shutting down
+[INFO] [1798041448.611194718] [benchmark]: Destroying
+[INFO] [1798041448.642301343] [costmap]: Destroying
+[INFO] [1798041448.668061676] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.668911593] [costmap]: Creating Costmap
+[INFO] [1798041448.668959260] [costmap]: Configuring
+[INFO] [1798041448.671248010] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041448.671377801] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041448.680894968] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.680948010] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.680961176] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.683018593] [costmap]: Shutting down
+[INFO] [1798041448.683029468] [benchmark]: Destroying
+[INFO] [1798041448.709620676] [costmap]: Destroying
+[INFO] [1798041448.726226718] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.726603176] [costmap]: Creating Costmap
+[INFO] [1798041448.726625051] [costmap]: Configuring
+[INFO] [1798041448.728822385] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041448.728944676] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041448.739751468] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.739826968] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.739840635] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.743233551] [costmap]: Shutting down
+[INFO] [1798041448.743281051] [benchmark]: Destroying
+[INFO] [1798041448.776190802] [costmap]: Destroying
+[INFO] [1798041448.807737468] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.808057968] [costmap]: Creating Costmap
+[INFO] [1798041448.808085218] [costmap]: Configuring
+[INFO] [1798041448.810438635] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041448.810646635] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041448.819598843] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.819672052] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.819686302] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.825150677] [costmap]: Shutting down
+[INFO] [1798041448.825178635] [benchmark]: Destroying
+[INFO] [1798041448.858999677] [costmap]: Destroying
+[INFO] [1798041448.887125052] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.887381927] [costmap]: Creating Costmap
+[INFO] [1798041448.887398302] [costmap]: Configuring
+[INFO] [1798041448.889333677] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041448.889439552] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041448.897691927] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.897729260] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.897757968] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.903524010] [costmap]: Shutting down
+[INFO] [1798041448.903579177] [benchmark]: Destroying
+[INFO] [1798041448.934014760] [costmap]: Destroying
+[INFO] [1798041448.962585927] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.962839885] [costmap]: Creating Costmap
+[INFO] [1798041448.962856802] [costmap]: Configuring
+[INFO] [1798041448.964841302] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041448.964937218] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041448.974317302] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041448.974375135] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.974387177] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041448.977472052] [costmap]: Shutting down
+[INFO] [1798041448.977485093] [benchmark]: Destroying
+[INFO] [1798041449.012208677] [costmap]: Destroying
+[INFO] [1798041449.039541510] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.039888718] [costmap]: Creating Costmap
+[INFO] [1798041449.039911593] [costmap]: Configuring
+[INFO] [1798041449.047546468] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041449.047746468] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041449.057237427] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.057313302] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.057327135] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.060354468] [costmap]: Shutting down
+[INFO] [1798041449.060370135] [benchmark]: Destroying
+[INFO] [1798041449.085421843] [costmap]: Destroying
+[INFO] [1798041449.114653968] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.114934552] [costmap]: Creating Costmap
+[INFO] [1798041449.114954635] [costmap]: Configuring
+[INFO] [1798041449.117217635] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041449.117382760] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041449.126828760] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.126885052] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.126897260] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.134714093] [costmap]: Shutting down
+[INFO] [1798041449.134758468] [benchmark]: Destroying
+[INFO] [1798041449.172367843] [costmap]: Destroying
+[INFO] [1798041449.190952177] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.191229427] [costmap]: Creating Costmap
+[INFO] [1798041449.191252885] [costmap]: Configuring
+[INFO] [1798041449.193351718] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041449.193454177] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041449.202995718] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.203063135] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.203076343] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.210158218] [costmap]: Shutting down
+[INFO] [1798041449.210172427] [benchmark]: Destroying
+[INFO] [1798041449.248013593] [costmap]: Destroying
+[INFO] [1798041449.270378177] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.270745635] [costmap]: Creating Costmap
+[INFO] [1798041449.270767427] [costmap]: Configuring
+[INFO] [1798041449.272925385] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041449.273032052] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041449.282146135] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.282183927] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.282195718] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.291513135] [costmap]: Shutting down
+[INFO] [1798041449.291555718] [benchmark]: Destroying
+[INFO] [1798041449.320473343] [costmap]: Destroying
+[INFO] [1798041449.347308135] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.347560593] [costmap]: Creating Costmap
+[INFO] [1798041449.347577260] [costmap]: Configuring
+[INFO] [1798041449.349647052] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041449.349751593] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041449.358609552] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.358645718] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.358657927] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.360227885] [costmap]: Shutting down
+[INFO] [1798041449.360235802] [benchmark]: Destroying
+[INFO] [1798041449.398053135] [costmap]: Destroying
+[INFO] [1798041449.425111135] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.425314135] [costmap]: Creating Costmap
+[INFO] [1798041449.425330385] [costmap]: Configuring
+[INFO] [1798041449.427640260] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041449.427732343] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041449.437418343] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.437452718] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.437467135] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.439266010] [costmap]: Shutting down
+[INFO] [1798041449.439273718] [benchmark]: Destroying
+[INFO] [1798041449.468084302] [costmap]: Destroying
+[INFO] [1798041449.493707760] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.493899302] [costmap]: Creating Costmap
+[INFO] [1798041449.493917260] [costmap]: Configuring
+[INFO] [1798041449.496130760] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041449.496236844] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041449.506366135] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.506414719] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.506428344] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.530590469] [costmap]: Shutting down
+[INFO] [1798041449.530599010] [benchmark]: Destroying
+[INFO] [1798041449.557353177] [costmap]: Destroying
+[INFO] [1798041449.583788635] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.583952177] [costmap]: Creating Costmap
+[INFO] [1798041449.583965927] [costmap]: Configuring
+[INFO] [1798041449.585879260] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041449.585954427] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041449.594569885] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.594602177] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.594612177] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.597840844] [costmap]: Shutting down
+[INFO] [1798041449.597847552] [benchmark]: Destroying
+[INFO] [1798041449.633977052] [costmap]: Destroying
+[INFO] [1798041449.657132094] [costmap]: 
+	costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.657296469] [costmap]: Creating Costmap
+[INFO] [1798041449.657311552] [costmap]: Configuring
+[INFO] [1798041449.659451760] [costmap]: Using plugin "inflation_layer"
+[INFO] [1798041449.659555760] [costmap]: Initialized plugin "inflation_layer"
+[INFO] [1798041449.668725219] [benchmark]: 
+	benchmark lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1798041449.668758344] [benchmark]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.668769427] [benchmark]: InflationBenchCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1798041449.730218677] [costmap]: Shutting down
+[INFO] [1798041449.730230594] [benchmark]: Destroying
+[INFO] [1798041449.762077844] [costmap]: Destroying

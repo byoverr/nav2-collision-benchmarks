@@ -1,0 +1,6 @@
+Test Passed.
+poses=5898240 skipped=2108147 reference_hits=3605935 missed=0
+Test Passed.
+aarch64
+g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+100% tests passed, 0 tests failed out of 2

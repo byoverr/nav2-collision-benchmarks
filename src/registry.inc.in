@@ -1,0 +1,8 @@
+// Generated from the factory names in checkers/. Always keep stock first.
+@factory_declarations@
+Methods methods() {
+  Methods result;
+  result.push_back(std::make_unique<Stock>());
+@factory_calls@
+  return result;
+}
